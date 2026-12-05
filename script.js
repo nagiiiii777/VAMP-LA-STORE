@@ -67,7 +67,7 @@ const products = [
     },
     {
         id: 9,
-        name: "200発武器アップグレード",
+        name: "150発武器アップグレード",
         category: "武器",
         price: 6000,
         image: "image/product8.png",
